@@ -1,0 +1,14 @@
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/bin/Debug/net10.0/homeworkWeekTwelve
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/bin/Debug/net10.0/homeworkWeekTwelve.deps.json
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/bin/Debug/net10.0/homeworkWeekTwelve.runtimeconfig.json
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/bin/Debug/net10.0/homeworkWeekTwelve.dll
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/bin/Debug/net10.0/homeworkWeekTwelve.pdb
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/obj/Debug/net10.0/homeworkWeekTwelve.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/obj/Debug/net10.0/homeworkWeekTwelve.AssemblyInfoInputs.cache
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/obj/Debug/net10.0/homeworkWeekTwelve.AssemblyInfo.cs
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/obj/Debug/net10.0/homeworkWeekTwelve.csproj.CoreCompileInputs.cache
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/obj/Debug/net10.0/homeworkWeekTwelve.dll
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/obj/Debug/net10.0/refint/homeworkWeekTwelve.dll
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/obj/Debug/net10.0/homeworkWeekTwelve.pdb
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/obj/Debug/net10.0/homeworkWeekTwelve.genruntimeconfig.cache
+/Users/anabogdanova/Desktop/CodeYou/homeworkWeekTwelve/obj/Debug/net10.0/ref/homeworkWeekTwelve.dll
